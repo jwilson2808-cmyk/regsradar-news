@@ -1,5 +1,5 @@
 # News source coverage
-Checked: 2026-11-28T09:14:43.359Z
+Checked: 2026-11-29T09:15:23.364Z
 Active verified articles: 1
 
 Website accessibility is distinct from working document monitoring. State legislative index checks do not constitute bill-action monitoring.
@@ -31,7 +31,7 @@ Website accessibility is distinct from working document monitoring. State legisl
 | California Department of Financial Protection and Innovation | partial_scan | 0 |
 | Colorado Department of Regulatory Agencies Division of Banking | failed | 0 |
 | State of Connecticut Department of Banking | partial_scan | 0 |
-| Delaware Office of the State Bank Commissioner | partial_scan | 0 |
+| Delaware Office of the State Bank Commissioner | no_parseable_publications | 0 |
 | Florida Office of Financial Regulation | partial_scan | 0 |
 | Georgia Department of Banking & Finance | partial_scan | 0 |
 | Hawaii Department of Commerce and Consumer Affairs - Financial Institutions | partial_scan | 0 |
@@ -52,7 +52,7 @@ Website accessibility is distinct from working document monitoring. State legisl
 | Montana Dept of Administration Division of Banking & Financial Institutions | partial_scan | 0 |
 | Nebraska Department of Banking and Finance | partial_scan | 0 |
 | Nevada Department of Business & Industry Financial Institutions Division | partial_scan | 0 |
-| New Hampshire Banking Department | no_parseable_publications | 0 |
+| New Hampshire Banking Department | failed | 0 |
 | New Jersey Department of Banking and Insurance | partial_scan | 0 |
 | New Mexico Regulation and Licensing Department Financial Institutions Division | partial_scan | 0 |
 | New York State Department of Financial Services | partial_scan | 0 |
@@ -64,7 +64,7 @@ Website accessibility is distinct from working document monitoring. State legisl
 | Pennsylvania Department of Banking & Securities | no_parseable_publications | 0 |
 | Rhode Island Department of Business Regulation | failed | 0 |
 | South Carolina State Board of Financial Institutions Banking Division | no_parseable_publications | 0 |
-| South Dakota Department of Labor and Regulation Division of Banking | failed | 0 |
+| South Dakota Department of Labor and Regulation Division of Banking | partial_scan | 0 |
 | Tennessee Department of Financial Institutions | failed | 0 |
 | Texas Department of Banking | partial_scan | 0 |
 | Utah Department of Financial Institutions | partial_scan | 0 |
@@ -101,12 +101,12 @@ Website accessibility is distinct from working document monitoring. State legisl
 | Missouri Legislature | failed | 0 |
 | Montana Legislature | failed | 0 |
 | Nebraska Legislature | action_adapter_required | 0 |
-| Nevada Legislature | action_adapter_required | 0 |
+| Nevada Legislature | failed | 0 |
 | New Hampshire Legislature | action_adapter_required | 0 |
 | New Jersey Legislature | action_adapter_required | 0 |
 | New Mexico Legislature | failed | 0 |
 | New York Legislature | action_adapter_required | 0 |
-| North Carolina Legislature | failed | 0 |
+| North Carolina Legislature | action_adapter_required | 0 |
 | North Dakota Legislature | action_adapter_required | 0 |
 | Ohio Legislature | failed | 0 |
 | Oklahoma Legislature | action_adapter_required | 0 |
