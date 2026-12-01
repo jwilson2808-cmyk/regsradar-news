@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-11-30",
-  "generatedAt": "2026-11-30T09:51:09.692Z",
+  "asOf": "2026-12-01",
+  "generatedAt": "2026-12-01T10:57:46.927Z",
   "policy": "14-day active feed based on original publication or verified material legislative action date; ordinary website modifications do not refresh age.",
-  "activeArticleCount": 1,
+  "activeArticleCount": 0,
   "sources": [
     {
       "id": "document-fannie-sel-2026-10",
@@ -12,7 +12,7 @@
       "errors": [
         "Official source returned HTTP 403"
       ],
-      "checkedAt": "2026-11-30T09:50:37.751Z",
+      "checkedAt": "2026-12-01T10:57:32.715Z",
       "verifiedCount": 0
     },
     {
@@ -23,7 +23,7 @@
       "errors": [
         "Official source returned HTTP 403"
       ],
-      "checkedAt": "2026-11-30T09:50:37.766Z",
+      "checkedAt": "2026-12-01T10:57:32.715Z",
       "verifiedCount": 0
     },
     {
@@ -31,7 +31,7 @@
       "name": "Federal Register reviewed mortgage publications",
       "url": "https://www.federalregister.gov/api/v1/documents.json",
       "status": "reviewed_subset",
-      "checkedAt": "2026-11-30T09:50:38.915Z",
+      "checkedAt": "2026-12-01T10:57:33.495Z",
       "verifiedCount": 13,
       "discoveredCount": 82,
       "excludedPendingReview": 69,
@@ -43,7 +43,7 @@
       "name": "CFPB",
       "url": "https://www.consumerfinance.gov/about-us/newsroom/",
       "kind": "official-publications",
-      "checkedAt": "2026-11-30T09:50:38.915Z",
+      "checkedAt": "2026-12-01T10:57:33.496Z",
       "verifiedCount": 0,
       "errors": [
         {
@@ -88,7 +88,7 @@
       "name": "HUD",
       "url": "https://www.hud.gov/press",
       "kind": "official-publications",
-      "checkedAt": "2026-11-30T09:50:38.915Z",
+      "checkedAt": "2026-12-01T10:57:33.496Z",
       "verifiedCount": 0,
       "errors": [
         "No dated document candidates parsed; may require RSS, API, pagination, or JavaScript adapter."
@@ -101,7 +101,7 @@
       "name": "HUD/FHA Mortgagee Letters",
       "url": "https://www.hud.gov/program_offices/administration/hudclips/letters/mortgagee",
       "kind": "official-publications",
-      "checkedAt": "2026-11-30T09:50:38.915Z",
+      "checkedAt": "2026-12-01T10:57:33.496Z",
       "verifiedCount": 0,
       "errors": [
         "No dated document candidates parsed; may require RSS, API, pagination, or JavaScript adapter."
@@ -114,7 +114,7 @@
       "name": "FHFA",
       "url": "https://www.fhfa.gov/news/news-release",
       "kind": "official-publications",
-      "checkedAt": "2026-11-30T09:50:38.915Z",
+      "checkedAt": "2026-12-01T10:57:33.496Z",
       "verifiedCount": 0,
       "errors": [
         "No dated document candidates parsed; may require RSS, API, pagination, or JavaScript adapter."
@@ -127,7 +127,7 @@
       "name": "OCC",
       "url": "https://www.occ.gov/news-issuances/news-releases/index-news-releases.html",
       "kind": "official-publications",
-      "checkedAt": "2026-11-30T09:50:38.915Z",
+      "checkedAt": "2026-12-01T10:57:33.496Z",
       "verifiedCount": 0,
       "errors": [
         "Official source returned HTTP 404"
@@ -139,7 +139,7 @@
       "name": "Federal Reserve",
       "url": "https://www.federalreserve.gov/newsevents/pressreleases.htm",
       "kind": "official-publications",
-      "checkedAt": "2026-11-30T09:50:38.915Z",
+      "checkedAt": "2026-12-01T10:57:33.496Z",
       "verifiedCount": 0,
       "errors": [
         {
@@ -156,7 +156,7 @@
       "name": "FDIC",
       "url": "https://www.fdic.gov/news/press-releases",
       "kind": "official-publications",
-      "checkedAt": "2026-11-30T09:50:38.915Z",
+      "checkedAt": "2026-12-01T10:57:33.496Z",
       "verifiedCount": 0,
       "errors": [
         {
@@ -193,7 +193,7 @@
       "name": "NCUA",
       "url": "https://ncua.gov/newsroom/press-releases",
       "kind": "official-publications",
-      "checkedAt": "2026-11-30T09:50:38.915Z",
+      "checkedAt": "2026-12-01T10:57:33.496Z",
       "verifiedCount": 0,
       "errors": [
         {
@@ -234,7 +234,7 @@
       "name": "Fannie Mae",
       "url": "https://singlefamily.fanniemae.com/",
       "kind": "official-publications",
-      "checkedAt": "2026-11-30T09:50:39.209Z",
+      "checkedAt": "2026-12-01T10:57:33.695Z",
       "verifiedCount": 0,
       "errors": [
         "Official source returned HTTP 403"
@@ -246,7 +246,7 @@
       "name": "Fannie Mae Policy Announcements",
       "url": "https://singlefamily.fanniemae.com/news-events",
       "kind": "official-publications",
-      "checkedAt": "2026-11-30T09:50:39.264Z",
+      "checkedAt": "2026-12-01T10:57:33.753Z",
       "verifiedCount": 0,
       "errors": [
         "Official source returned HTTP 403"
@@ -258,7 +258,7 @@
       "name": "Freddie Mac Single-Family",
       "url": "https://sf.freddiemac.com/",
       "kind": "official-publications",
-      "checkedAt": "2026-11-30T09:50:39.346Z",
+      "checkedAt": "2026-12-01T10:57:33.762Z",
       "verifiedCount": 0,
       "errors": [
         {
@@ -291,7 +291,7 @@
       "name": "Freddie Mac Guide Bulletins",
       "url": "https://guide.freddiemac.com/app/guide/bulletins",
       "kind": "official-publications",
-      "checkedAt": "2026-11-30T09:50:39.371Z",
+      "checkedAt": "2026-12-01T10:57:33.774Z",
       "verifiedCount": 0,
       "errors": [
         "No dated document candidates parsed; may require RSS, API, pagination, or JavaScript adapter."
@@ -305,7 +305,7 @@
       "name": "VA Home Loan Circulars",
       "url": "https://www.benefits.va.gov/HOMELOANS/resources_circulars.asp",
       "kind": "official-publications",
-      "checkedAt": "2026-11-30T09:50:39.375Z",
+      "checkedAt": "2026-12-01T10:57:33.784Z",
       "verifiedCount": 0,
       "errors": [],
       "discoveredCount": 8,
@@ -317,7 +317,7 @@
       "name": "USDA Rural Development",
       "url": "https://www.rd.usda.gov/resources/directives/handbooks",
       "kind": "official-publications",
-      "checkedAt": "2026-11-30T09:50:39.496Z",
+      "checkedAt": "2026-12-01T10:57:33.811Z",
       "verifiedCount": 0,
       "errors": [
         "Official source returned HTTP 403"
@@ -329,7 +329,7 @@
       "name": "Ginnie Mae Issuer Requirements",
       "url": "https://www.ginniemae.gov/issuers/program_guidelines/Pages/mbsguideapmslib.aspx",
       "kind": "official-publications",
-      "checkedAt": "2026-11-30T09:50:39.606Z",
+      "checkedAt": "2026-12-01T10:57:33.828Z",
       "verifiedCount": 0,
       "errors": [
         "No dated document candidates parsed; may require RSS, API, pagination, or JavaScript adapter."
@@ -343,7 +343,7 @@
       "url": "https://banking.alabama.gov",
       "state": "Alabama",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:39.661Z",
+      "checkedAt": "2026-12-01T10:57:33.901Z",
       "verifiedCount": 0,
       "errors": [
         "No dated document candidates parsed; may require RSS, API, pagination, or JavaScript adapter."
@@ -357,7 +357,7 @@
       "url": "https://www.commerce.alaska.gov/web/dbs",
       "state": "Alaska",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:39.765Z",
+      "checkedAt": "2026-12-01T10:57:33.965Z",
       "verifiedCount": 0,
       "errors": [
         "Official source returned HTTP 403"
@@ -370,7 +370,7 @@
       "url": "https://difi.az.gov/",
       "state": "Arizona",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:39.943Z",
+      "checkedAt": "2026-12-01T10:57:34.152Z",
       "verifiedCount": 0,
       "errors": [
         "Official source returned HTTP 403"
@@ -383,7 +383,7 @@
       "url": "https://banking.arkansas.gov/",
       "state": "Arkansas",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:40.052Z",
+      "checkedAt": "2026-12-01T10:57:34.274Z",
       "verifiedCount": 0,
       "errors": [
         "No dated document candidates parsed; may require RSS, API, pagination, or JavaScript adapter."
@@ -397,7 +397,7 @@
       "url": "https://dfpi.ca.gov/",
       "state": "California",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:40.086Z",
+      "checkedAt": "2026-12-01T10:57:34.293Z",
       "verifiedCount": 0,
       "errors": [
         {
@@ -423,7 +423,7 @@
       "url": "https://banking.colorado.gov/",
       "state": "Colorado",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:40.091Z",
+      "checkedAt": "2026-12-01T10:57:34.325Z",
       "verifiedCount": 0,
       "errors": [
         "Official source returned HTTP 403"
@@ -436,7 +436,7 @@
       "url": "https://portal.ct.gov/dob",
       "state": "Connecticut",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:40.132Z",
+      "checkedAt": "2026-12-01T10:57:34.411Z",
       "verifiedCount": 0,
       "errors": [
         {
@@ -462,7 +462,7 @@
       "url": "https://banking.delaware.gov",
       "state": "Delaware",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:40.194Z",
+      "checkedAt": "2026-12-01T10:57:34.465Z",
       "verifiedCount": 0,
       "errors": [
         {
@@ -484,7 +484,7 @@
       "url": "https://www.flofr.gov/",
       "state": "Florida",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:40.296Z",
+      "checkedAt": "2026-12-01T10:57:34.682Z",
       "verifiedCount": 0,
       "errors": [
         {
@@ -506,7 +506,7 @@
       "url": "https://dbf.georgia.gov/",
       "state": "Georgia",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:40.349Z",
+      "checkedAt": "2026-12-01T10:57:34.721Z",
       "verifiedCount": 0,
       "errors": [
         {
@@ -532,7 +532,7 @@
       "url": "https://cca.hawaii.gov/dfi/",
       "state": "Hawaii",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:40.446Z",
+      "checkedAt": "2026-12-01T10:57:34.908Z",
       "verifiedCount": 0,
       "errors": [
         {
@@ -550,7 +550,7 @@
       "url": "https://www.finance.idaho.gov/",
       "state": "Idaho",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:41.441Z",
+      "checkedAt": "2026-12-01T10:57:35.643Z",
       "verifiedCount": 0,
       "errors": [
         {
@@ -576,7 +576,7 @@
       "url": "https://idfpr.illinois.gov/",
       "state": "Illinois",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:41.887Z",
+      "checkedAt": "2026-12-01T10:57:35.816Z",
       "verifiedCount": 0,
       "errors": [
         {
@@ -594,7 +594,7 @@
       "url": "https://www.in.gov/dfi/",
       "state": "Indiana",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:41.909Z",
+      "checkedAt": "2026-12-01T10:57:36.087Z",
       "verifiedCount": 0,
       "errors": [
         {
@@ -616,7 +616,7 @@
       "url": "https://idob.iowa.gov",
       "state": "Iowa",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:42.137Z",
+      "checkedAt": "2026-12-01T10:57:36.141Z",
       "verifiedCount": 0,
       "errors": [
         {
@@ -642,12 +642,12 @@
       "url": "https://www.osbckansas.gov",
       "state": "Kansas",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:42.230Z",
+      "checkedAt": "2026-12-01T10:57:36.237Z",
       "verifiedCount": 0,
-      "errors": [],
-      "discoveredCount": 1,
-      "status": "limited_document_scan",
-      "note": "Bounded discovery scan; reaching an index is not evidence of complete agency coverage."
+      "errors": [
+        "Official source returned HTTP 403"
+      ],
+      "status": "failed"
     },
     {
       "id": "state-kentucky",
@@ -655,7 +655,7 @@
       "url": "https://kfi.ky.gov/",
       "state": "Kentucky",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:42.289Z",
+      "checkedAt": "2026-12-01T10:57:36.291Z",
       "verifiedCount": 0,
       "errors": [
         {
@@ -673,7 +673,7 @@
       "url": "https://ofi.la.gov/",
       "state": "Louisiana",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:42.457Z",
+      "checkedAt": "2026-12-01T10:57:36.415Z",
       "verifiedCount": 0,
       "errors": [
         "No dated document candidates parsed; may require RSS, API, pagination, or JavaScript adapter."
@@ -687,7 +687,7 @@
       "url": "https://www.maine.gov/pfr/financialinstitutions/",
       "state": "Maine",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:42.665Z",
+      "checkedAt": "2026-12-01T10:57:36.494Z",
       "verifiedCount": 0,
       "errors": [
         "Official source returned HTTP 403"
@@ -700,7 +700,7 @@
       "url": "https://www.dllr.state.md.us/finance",
       "state": "Maryland",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:42.854Z",
+      "checkedAt": "2026-12-01T10:57:36.524Z",
       "verifiedCount": 0,
       "errors": [
         {
@@ -726,7 +726,7 @@
       "url": "https://www.mass.gov/orgs/division-of-banks",
       "state": "Massachusetts",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:42.907Z",
+      "checkedAt": "2026-12-01T10:57:36.590Z",
       "verifiedCount": 0,
       "errors": [
         {
@@ -752,7 +752,7 @@
       "url": "https://www.michigan.gov/difs/industry/banking",
       "state": "Michigan",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:42.912Z",
+      "checkedAt": "2026-12-01T10:57:36.634Z",
       "verifiedCount": 0,
       "errors": [
         "Official source returned HTTP 403"
@@ -765,7 +765,7 @@
       "url": "https://mn.gov/commerce/",
       "state": "Minnesota",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:42.970Z",
+      "checkedAt": "2026-12-01T10:57:36.774Z",
       "verifiedCount": 0,
       "errors": [
         {
@@ -783,7 +783,7 @@
       "url": "https://dbcf.ms.gov/",
       "state": "Mississippi",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:43.088Z",
+      "checkedAt": "2026-12-01T10:57:36.813Z",
       "verifiedCount": 0,
       "errors": [
         {
@@ -801,7 +801,7 @@
       "url": "https://finance.mo.gov/",
       "state": "Missouri",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:43.157Z",
+      "checkedAt": "2026-12-01T10:57:36.995Z",
       "verifiedCount": 0,
       "errors": [
         "No dated document candidates parsed; may require RSS, API, pagination, or JavaScript adapter."
@@ -815,7 +815,7 @@
       "url": "https://doa.mt.gov/bfid/",
       "state": "Montana",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:43.358Z",
+      "checkedAt": "2026-12-01T10:57:37.131Z",
       "verifiedCount": 0,
       "errors": [
         {
@@ -841,7 +841,7 @@
       "url": "https://ndbf.nebraska.gov/",
       "state": "Nebraska",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:43.419Z",
+      "checkedAt": "2026-12-01T10:57:37.198Z",
       "verifiedCount": 0,
       "errors": [
         {
@@ -859,7 +859,7 @@
       "url": "https://fid.nv.gov/",
       "state": "Nevada",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:43.460Z",
+      "checkedAt": "2026-12-01T10:57:37.428Z",
       "verifiedCount": 0,
       "errors": [
         {
@@ -885,13 +885,12 @@
       "url": "https://www.banking.nh.gov/",
       "state": "New Hampshire",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:43.710Z",
+      "checkedAt": "2026-12-01T10:57:37.644Z",
       "verifiedCount": 0,
       "errors": [
-        "No dated document candidates parsed; may require RSS, API, pagination, or JavaScript adapter."
+        "Official source returned HTTP 403"
       ],
-      "discoveredCount": 0,
-      "status": "no_parseable_publications"
+      "status": "failed"
     },
     {
       "id": "state-new-jersey",
@@ -899,7 +898,7 @@
       "url": "https://www.nj.gov/dobi/index.html",
       "state": "New Jersey",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:43.792Z",
+      "checkedAt": "2026-12-01T10:57:37.687Z",
       "verifiedCount": 0,
       "errors": [
         {
@@ -921,7 +920,7 @@
       "url": "https://www.rld.nm.gov/financial-institutions/",
       "state": "New Mexico",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:43.884Z",
+      "checkedAt": "2026-12-01T10:57:37.697Z",
       "verifiedCount": 0,
       "errors": [
         {
@@ -939,7 +938,7 @@
       "url": "https://www.dfs.ny.gov/",
       "state": "New York",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:43.982Z",
+      "checkedAt": "2026-12-01T10:57:37.712Z",
       "verifiedCount": 0,
       "errors": [
         {
@@ -965,7 +964,7 @@
       "url": "https://nccob.nc.gov/",
       "state": "North Carolina",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:44.177Z",
+      "checkedAt": "2026-12-01T10:57:38.076Z",
       "verifiedCount": 0,
       "errors": [
         {
@@ -987,11 +986,16 @@
       "url": "https://www.nd.gov/dfi/",
       "state": "North Dakota",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:44.368Z",
+      "checkedAt": "2026-12-01T10:57:38.097Z",
       "verifiedCount": 0,
-      "errors": [],
+      "errors": [
+        {
+          "url": "https://www.nd.gov/dfi/news/nd-department-financial-institutions-joins-15m-settlement-mortgage-servicer",
+          "message": "Official source returned HTTP 403"
+        }
+      ],
       "discoveredCount": 1,
-      "status": "limited_document_scan",
+      "status": "partial_scan",
       "note": "Bounded discovery scan; reaching an index is not evidence of complete agency coverage."
     },
     {
@@ -1000,7 +1004,7 @@
       "url": "https://com.ohio.gov/divisions-and-programs/financial-institutions/",
       "state": "Ohio",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:44.456Z",
+      "checkedAt": "2026-12-01T10:57:38.139Z",
       "verifiedCount": 0,
       "errors": [
         "Official source returned HTTP 404"
@@ -1013,7 +1017,7 @@
       "url": "https://banking.ok.gov",
       "state": "Oklahoma",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:44.567Z",
+      "checkedAt": "2026-12-01T10:57:38.320Z",
       "verifiedCount": 0,
       "errors": [
         "Destination is outside official source hosts: oklahoma.gov"
@@ -1026,7 +1030,7 @@
       "url": "https://dfr.oregon.gov/Pages/index.aspx",
       "state": "Oregon",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:44.767Z",
+      "checkedAt": "2026-12-01T10:57:38.352Z",
       "verifiedCount": 0,
       "errors": [
         {
@@ -1052,7 +1056,7 @@
       "url": "https://www.pa.gov/agencies/dobs",
       "state": "Pennsylvania",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:44.879Z",
+      "checkedAt": "2026-12-01T10:57:38.601Z",
       "verifiedCount": 0,
       "errors": [
         "No dated document candidates parsed; may require RSS, API, pagination, or JavaScript adapter."
@@ -1066,7 +1070,7 @@
       "url": "https://dbr.ri.gov/",
       "state": "Rhode Island",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:44.895Z",
+      "checkedAt": "2026-12-01T10:57:38.609Z",
       "verifiedCount": 0,
       "errors": [
         "Official source returned HTTP 403"
@@ -1079,7 +1083,7 @@
       "url": "https://banking.sc.gov/",
       "state": "South Carolina",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:44.986Z",
+      "checkedAt": "2026-12-01T10:57:38.667Z",
       "verifiedCount": 0,
       "errors": [
         "No dated document candidates parsed; may require RSS, API, pagination, or JavaScript adapter."
@@ -1093,7 +1097,7 @@
       "url": "https://dlr.sd.gov/banking/default.aspx",
       "state": "South Dakota",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:45.090Z",
+      "checkedAt": "2026-12-01T10:57:38.698Z",
       "verifiedCount": 0,
       "errors": [
         {
@@ -1119,10 +1123,10 @@
       "url": "https://www.tn.gov/tdfi",
       "state": "Tennessee",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:45.215Z",
+      "checkedAt": "2026-12-01T10:57:38.720Z",
       "verifiedCount": 0,
       "errors": [
-        "Official source request failed (connection, size, redirect, or timeout)"
+        "Official source returned HTTP 403"
       ],
       "status": "failed"
     },
@@ -1132,7 +1136,7 @@
       "url": "https://www.dob.texas.gov",
       "state": "Texas",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:45.249Z",
+      "checkedAt": "2026-12-01T10:57:38.774Z",
       "verifiedCount": 0,
       "errors": [
         {
@@ -1158,7 +1162,7 @@
       "url": "https://dfi.utah.gov/",
       "state": "Utah",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:45.271Z",
+      "checkedAt": "2026-12-01T10:57:38.929Z",
       "verifiedCount": 0,
       "errors": [
         {
@@ -1176,7 +1180,7 @@
       "url": "https://dfr.vermont.gov/",
       "state": "Vermont",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:45.398Z",
+      "checkedAt": "2026-12-01T10:57:39.090Z",
       "verifiedCount": 0,
       "errors": [
         "Official source returned HTTP 403"
@@ -1189,7 +1193,7 @@
       "url": "https://www.scc.virginia.gov/regulated-industries/bureau-of-financial-institutions/",
       "state": "Virginia",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:45.675Z",
+      "checkedAt": "2026-12-01T10:57:39.362Z",
       "verifiedCount": 0,
       "errors": [
         {
@@ -1215,8 +1219,8 @@
       "url": "https://dfi.wa.gov/",
       "state": "Washington",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:45.910Z",
-      "verifiedCount": 1,
+      "checkedAt": "2026-12-01T10:57:39.414Z",
+      "verifiedCount": 0,
       "errors": [
         {
           "url": "https://dfi.wa.gov/industry",
@@ -1237,7 +1241,7 @@
       "url": "https://www.dfi.wv.gov",
       "state": "West Virginia",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:46.594Z",
+      "checkedAt": "2026-12-01T10:57:39.587Z",
       "verifiedCount": 0,
       "errors": [
         "Official source request failed (connection, size, redirect, or timeout)"
@@ -1250,7 +1254,7 @@
       "url": "https://dfi.wi.gov/Pages/Home.aspx",
       "state": "Wisconsin",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:46.625Z",
+      "checkedAt": "2026-12-01T10:57:39.637Z",
       "verifiedCount": 0,
       "errors": [
         "No dated document candidates parsed; may require RSS, API, pagination, or JavaScript adapter."
@@ -1264,7 +1268,7 @@
       "url": "https://wyomingbankingdivision.wyo.gov/",
       "state": "Wyoming",
       "kind": "state-regulator",
-      "checkedAt": "2026-11-30T09:50:46.660Z",
+      "checkedAt": "2026-12-01T10:57:39.925Z",
       "verifiedCount": 0,
       "errors": [
         "No dated document candidates parsed; may require RSS, API, pagination, or JavaScript adapter."
@@ -1278,7 +1282,7 @@
       "url": "https://alison.legislature.state.al.us/",
       "state": "Alabama",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:46.809Z",
+      "checkedAt": "2026-12-01T10:57:39.941Z",
       "verifiedCount": 0,
       "errors": [
         "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
@@ -1291,10 +1295,10 @@
       "url": "https://www.akleg.gov/",
       "state": "Alaska",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:46.961Z",
+      "checkedAt": "2026-12-01T10:57:40.036Z",
       "verifiedCount": 0,
       "errors": [
-        "Official source returned HTTP 526"
+        "Destination is outside official source hosts: w3.akleg.gov"
       ],
       "status": "failed"
     },
@@ -1304,7 +1308,7 @@
       "url": "https://www.azleg.gov/",
       "state": "Arizona",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:46.979Z",
+      "checkedAt": "2026-12-01T10:57:40.204Z",
       "verifiedCount": 0,
       "errors": [
         "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
@@ -1317,7 +1321,7 @@
       "url": "https://www.arkleg.state.ar.us/",
       "state": "Arkansas",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:47.157Z",
+      "checkedAt": "2026-12-01T10:57:40.255Z",
       "verifiedCount": 0,
       "errors": [
         "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
@@ -1330,7 +1334,7 @@
       "url": "https://leginfo.legislature.ca.gov/",
       "state": "California",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:47.170Z",
+      "checkedAt": "2026-12-01T10:57:40.551Z",
       "verifiedCount": 0,
       "errors": [
         "Official source returned HTTP 403"
@@ -1343,7 +1347,7 @@
       "url": "https://leg.colorado.gov/",
       "state": "Colorado",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:47.204Z",
+      "checkedAt": "2026-12-01T10:57:40.601Z",
       "verifiedCount": 0,
       "errors": [
         "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
@@ -1356,7 +1360,7 @@
       "url": "https://www.cga.ct.gov/",
       "state": "Connecticut",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:47.208Z",
+      "checkedAt": "2026-12-01T10:57:40.608Z",
       "verifiedCount": 0,
       "errors": [
         "Official source request failed (connection, size, redirect, or timeout)"
@@ -1369,7 +1373,7 @@
       "url": "https://legis.delaware.gov/",
       "state": "Delaware",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:47.282Z",
+      "checkedAt": "2026-12-01T10:57:40.711Z",
       "verifiedCount": 0,
       "errors": [
         "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
@@ -1382,7 +1386,7 @@
       "url": "https://www.leg.state.fl.us/",
       "state": "Florida",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:47.372Z",
+      "checkedAt": "2026-12-01T10:57:40.766Z",
       "verifiedCount": 0,
       "errors": [
         "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
@@ -1395,7 +1399,7 @@
       "url": "https://www.legis.ga.gov/",
       "state": "Georgia",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:47.669Z",
+      "checkedAt": "2026-12-01T10:57:41.067Z",
       "verifiedCount": 0,
       "errors": [
         "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
@@ -1408,7 +1412,7 @@
       "url": "https://www.capitol.hawaii.gov/",
       "state": "Hawaii",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:47.675Z",
+      "checkedAt": "2026-12-01T10:57:41.118Z",
       "verifiedCount": 0,
       "errors": [
         "Official source returned HTTP 403"
@@ -1421,7 +1425,7 @@
       "url": "https://legislature.idaho.gov/",
       "state": "Idaho",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:47.694Z",
+      "checkedAt": "2026-12-01T10:57:41.178Z",
       "verifiedCount": 0,
       "errors": [
         "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
@@ -1434,7 +1438,7 @@
       "url": "https://www.ilga.gov/",
       "state": "Illinois",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:47.739Z",
+      "checkedAt": "2026-12-01T10:57:41.213Z",
       "verifiedCount": 0,
       "errors": [
         "Official source request failed (connection, size, redirect, or timeout)"
@@ -1447,7 +1451,7 @@
       "url": "https://iga.in.gov/",
       "state": "Indiana",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:47.790Z",
+      "checkedAt": "2026-12-01T10:57:41.245Z",
       "verifiedCount": 0,
       "errors": [
         "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
@@ -1460,7 +1464,7 @@
       "url": "https://www.legis.iowa.gov/",
       "state": "Iowa",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:47.808Z",
+      "checkedAt": "2026-12-01T10:57:41.272Z",
       "verifiedCount": 0,
       "errors": [
         "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
@@ -1473,7 +1477,7 @@
       "url": "https://www.kslegislature.gov/",
       "state": "Kansas",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:47.873Z",
+      "checkedAt": "2026-12-01T10:57:41.319Z",
       "verifiedCount": 0,
       "errors": [
         "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
@@ -1486,7 +1490,7 @@
       "url": "https://legislature.ky.gov/",
       "state": "Kentucky",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:47.909Z",
+      "checkedAt": "2026-12-01T10:57:41.428Z",
       "verifiedCount": 0,
       "errors": [
         "Official source returned HTTP 403"
@@ -1499,7 +1503,7 @@
       "url": "https://legis.la.gov/",
       "state": "Louisiana",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:47.920Z",
+      "checkedAt": "2026-12-01T10:57:41.470Z",
       "verifiedCount": 0,
       "errors": [
         "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
@@ -1512,7 +1516,7 @@
       "url": "https://legislature.maine.gov/",
       "state": "Maine",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:47.925Z",
+      "checkedAt": "2026-12-01T10:57:41.536Z",
       "verifiedCount": 0,
       "errors": [
         "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
@@ -1525,7 +1529,7 @@
       "url": "https://mgaleg.maryland.gov/",
       "state": "Maryland",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:48.094Z",
+      "checkedAt": "2026-12-01T10:57:41.736Z",
       "verifiedCount": 0,
       "errors": [
         "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
@@ -1538,7 +1542,7 @@
       "url": "https://malegislature.gov/",
       "state": "Massachusetts",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:48.111Z",
+      "checkedAt": "2026-12-01T10:57:41.750Z",
       "verifiedCount": 0,
       "errors": [
         "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
@@ -1551,7 +1555,7 @@
       "url": "https://www.legislature.mi.gov/",
       "state": "Michigan",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:48.146Z",
+      "checkedAt": "2026-12-01T10:57:41.841Z",
       "verifiedCount": 0,
       "errors": [
         "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
@@ -1564,7 +1568,7 @@
       "url": "https://www.revisor.mn.gov/",
       "state": "Minnesota",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:48.195Z",
+      "checkedAt": "2026-12-01T10:57:41.879Z",
       "verifiedCount": 0,
       "errors": [
         "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
@@ -1577,7 +1581,7 @@
       "url": "https://www.legislature.ms.gov/",
       "state": "Mississippi",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:48.294Z",
+      "checkedAt": "2026-12-01T10:57:41.884Z",
       "verifiedCount": 0,
       "errors": [
         "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
@@ -1590,7 +1594,7 @@
       "url": "https://house.mo.gov/",
       "state": "Missouri",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:48.328Z",
+      "checkedAt": "2026-12-01T10:57:42.002Z",
       "verifiedCount": 0,
       "errors": [
         "Official source returned HTTP 403"
@@ -1603,7 +1607,7 @@
       "url": "https://leg.mt.gov/",
       "state": "Montana",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:48.379Z",
+      "checkedAt": "2026-12-01T10:57:42.145Z",
       "verifiedCount": 0,
       "errors": [
         "Destination is outside official source hosts: www.legmt.gov"
@@ -1616,7 +1620,7 @@
       "url": "https://nebraskalegislature.gov/",
       "state": "Nebraska",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:48.450Z",
+      "checkedAt": "2026-12-01T10:57:42.162Z",
       "verifiedCount": 0,
       "errors": [
         "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
@@ -1629,7 +1633,7 @@
       "url": "https://www.leg.state.nv.us/",
       "state": "Nevada",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:48.471Z",
+      "checkedAt": "2026-12-01T10:57:42.341Z",
       "verifiedCount": 0,
       "errors": [
         "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
@@ -1642,7 +1646,7 @@
       "url": "https://gc.nh.gov/",
       "state": "New Hampshire",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:48.591Z",
+      "checkedAt": "2026-12-01T10:57:42.399Z",
       "verifiedCount": 0,
       "errors": [
         "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
@@ -1655,7 +1659,7 @@
       "url": "https://www.njleg.state.nj.us/",
       "state": "New Jersey",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:48.634Z",
+      "checkedAt": "2026-12-01T10:57:42.476Z",
       "verifiedCount": 0,
       "errors": [
         "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
@@ -1668,12 +1672,12 @@
       "url": "https://www.nmlegis.gov/",
       "state": "New Mexico",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:48.837Z",
+      "checkedAt": "2026-12-01T10:57:42.522Z",
       "verifiedCount": 0,
       "errors": [
-        "Official source request failed (connection, size, redirect, or timeout)"
+        "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
       ],
-      "status": "failed"
+      "status": "action_adapter_required"
     },
     {
       "id": "leg-new-york",
@@ -1681,7 +1685,7 @@
       "url": "https://www.nysenate.gov/legislation",
       "state": "New York",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:48.848Z",
+      "checkedAt": "2026-12-01T10:57:42.561Z",
       "verifiedCount": 0,
       "errors": [
         "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
@@ -1694,7 +1698,7 @@
       "url": "https://www.ncleg.gov/",
       "state": "North Carolina",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:48.881Z",
+      "checkedAt": "2026-12-01T10:57:42.675Z",
       "verifiedCount": 0,
       "errors": [
         "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
@@ -1707,7 +1711,7 @@
       "url": "https://ndlegis.gov/",
       "state": "North Dakota",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:48.980Z",
+      "checkedAt": "2026-12-01T10:57:42.749Z",
       "verifiedCount": 0,
       "errors": [
         "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
@@ -1720,7 +1724,7 @@
       "url": "https://www.legislature.ohio.gov/",
       "state": "Ohio",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:49.045Z",
+      "checkedAt": "2026-12-01T10:57:42.934Z",
       "verifiedCount": 0,
       "errors": [
         "Official source request failed (connection, size, redirect, or timeout)"
@@ -1733,7 +1737,7 @@
       "url": "https://www.oklegislature.gov/",
       "state": "Oklahoma",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:49.091Z",
+      "checkedAt": "2026-12-01T10:57:42.998Z",
       "verifiedCount": 0,
       "errors": [
         "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
@@ -1746,7 +1750,7 @@
       "url": "https://www.oregonlegislature.gov/",
       "state": "Oregon",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:49.185Z",
+      "checkedAt": "2026-12-01T10:57:43.069Z",
       "verifiedCount": 0,
       "errors": [
         "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
@@ -1759,7 +1763,7 @@
       "url": "https://www.legis.state.pa.us/",
       "state": "Pennsylvania",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:49.290Z",
+      "checkedAt": "2026-12-01T10:57:43.138Z",
       "verifiedCount": 0,
       "errors": [
         "Official source returned HTTP 403"
@@ -1772,7 +1776,7 @@
       "url": "https://www.rilegislature.gov/",
       "state": "Rhode Island",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:49.297Z",
+      "checkedAt": "2026-12-01T10:57:43.143Z",
       "verifiedCount": 0,
       "errors": [
         "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
@@ -1785,7 +1789,7 @@
       "url": "https://www.scstatehouse.gov/",
       "state": "South Carolina",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:49.440Z",
+      "checkedAt": "2026-12-01T10:57:43.216Z",
       "verifiedCount": 0,
       "errors": [
         "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
@@ -1798,7 +1802,7 @@
       "url": "https://sdlegislature.gov/",
       "state": "South Dakota",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:49.635Z",
+      "checkedAt": "2026-12-01T10:57:43.256Z",
       "verifiedCount": 0,
       "errors": [
         "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
@@ -1811,7 +1815,7 @@
       "url": "https://www.capitol.tn.gov/",
       "state": "Tennessee",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:49.766Z",
+      "checkedAt": "2026-12-01T10:57:43.327Z",
       "verifiedCount": 0,
       "errors": [
         "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
@@ -1824,7 +1828,7 @@
       "url": "https://capitol.texas.gov/",
       "state": "Texas",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:49.937Z",
+      "checkedAt": "2026-12-01T10:57:43.426Z",
       "verifiedCount": 0,
       "errors": [
         "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
@@ -1837,7 +1841,7 @@
       "url": "https://le.utah.gov/",
       "state": "Utah",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:49.970Z",
+      "checkedAt": "2026-12-01T10:57:43.471Z",
       "verifiedCount": 0,
       "errors": [
         "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
@@ -1850,7 +1854,7 @@
       "url": "https://legislature.vermont.gov/",
       "state": "Vermont",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:50.148Z",
+      "checkedAt": "2026-12-01T10:57:43.533Z",
       "verifiedCount": 0,
       "errors": [
         "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
@@ -1863,7 +1867,7 @@
       "url": "https://lis.virginia.gov/",
       "state": "Virginia",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:50.275Z",
+      "checkedAt": "2026-12-01T10:57:43.596Z",
       "verifiedCount": 0,
       "errors": [
         "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
@@ -1876,7 +1880,7 @@
       "url": "https://app.leg.wa.gov/",
       "state": "Washington",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:50.372Z",
+      "checkedAt": "2026-12-01T10:57:43.723Z",
       "verifiedCount": 0,
       "errors": [
         "Official source returned HTTP 403"
@@ -1889,12 +1893,12 @@
       "url": "https://www.wvlegislature.gov/",
       "state": "West Virginia",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:50.432Z",
+      "checkedAt": "2026-12-01T10:57:43.738Z",
       "verifiedCount": 0,
       "errors": [
-        "Official source request failed (connection, size, redirect, or timeout)"
+        "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
       ],
-      "status": "failed"
+      "status": "action_adapter_required"
     },
     {
       "id": "leg-wisconsin",
@@ -1902,7 +1906,7 @@
       "url": "https://legis.wisconsin.gov/",
       "state": "Wisconsin",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:50.698Z",
+      "checkedAt": "2026-12-01T10:57:43.780Z",
       "verifiedCount": 0,
       "errors": [
         "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
@@ -1915,7 +1919,7 @@
       "url": "https://www.wyoleg.gov/",
       "state": "Wyoming",
       "kind": "legislature",
-      "checkedAt": "2026-11-30T09:50:50.917Z",
+      "checkedAt": "2026-12-01T10:57:43.888Z",
       "verifiedCount": 0,
       "errors": [
         "Index access checked only. This state needs a verified bill/action adapter before legislative events can be published."
@@ -1927,7 +1931,7 @@
       "name": "Congress.gov public legislation",
       "url": "https://www.congress.gov/rss/most-recent-bills.xml",
       "kind": "federal-legislation",
-      "checkedAt": "2026-11-30T09:51:08.446Z",
+      "checkedAt": "2026-12-01T10:57:45.791Z",
       "verifiedCount": 0,
       "errors": [
         "Official source returned HTTP 404"
@@ -1939,7 +1943,7 @@
       "name": "U.S. Congress / GovInfo bill status",
       "url": "https://www.govinfo.gov/rss/bills.xml",
       "kind": "federal-legislation",
-      "checkedAt": "2026-11-30T09:51:09.207Z",
+      "checkedAt": "2026-12-01T10:57:46.634Z",
       "verifiedCount": 0,
       "errors": [],
       "discoveredCount": 3,
