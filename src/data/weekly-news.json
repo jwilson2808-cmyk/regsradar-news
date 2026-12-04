@@ -1,8 +1,29 @@
 {
-  "windowStart": "2026-11-20",
-  "windowEnd": "2026-12-03",
-  "status": "unavailable",
-  "generatedAt": "2026-12-03T10:58:58.875Z",
+  "windowStart": "2026-11-21",
+  "windowEnd": "2026-12-04",
+  "status": "verified",
+  "generatedAt": "2026-12-04T09:40:33.838Z",
   "sourceName": "Official primary sources",
-  "articles": []
+  "articles": [
+    {
+      "id": "va-a8b0423858541a1b",
+      "agency": "VA Home Loan Circulars",
+      "sourceName": "VA Home Loan Circulars",
+      "category": "Federal",
+      "title": "Circular 26-26-6: 2027 Conforming Loan Limits",
+      "summary": "On November 24, 2026, the Federal Housing Finance Agency (FHFA) announced the maximum conforming loan limits (CLL), also known as Freddie Mac CLL, for 2027. In VA’s program, the CLL can impact the entitlement calculation for some Veterans. The new FHFA loan limits are found at: https://www.fhfa.gov/DataTools/Downloads/Pages/Conforming- Loan-Limit.aspx.",
+      "whatChanged": "On November 24, 2026, the Federal Housing Finance Agency (FHFA) announced the maximum conforming loan limits (CLL), also known as Freddie Mac CLL, for 2027. In VA’s program, the CLL can impact the entitlement calculation for some Veterans. The new FHFA loan limits are found at: https://www.fhfa.gov/DataTools/Downloads/Pages/Conforming- Loan-Limit.aspx.",
+      "whyItMatters": "Review the official mortgage-program circular for applicability, required actions, and deadlines.",
+      "affectedArea": "Underwriting and program requirements",
+      "topic": "Underwriting and program requirements",
+      "updateType": "Agency Guidance",
+      "publishedDate": "2026-12-03",
+      "sourceUrl": "https://www.benefits.va.gov/HOMELOANS/documents/circulars/26-26-06.pdf",
+      "documentReference": "Circular 26-26-6",
+      "mortgageRelevance": "Official mortgage-program policy circular.",
+      "verifiedAt": "2026-12-04T09:40:21.802Z",
+      "contentFingerprint": "929004f23d3d266728a8ca7dee1dbad42ac5be2411206060fc9d3116f24273ae",
+      "firstSeenAt": "2026-12-04T09:40:21.802Z"
+    }
+  ]
 }
