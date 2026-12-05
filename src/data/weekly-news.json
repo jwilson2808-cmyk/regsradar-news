@@ -1,8 +1,8 @@
 {
-  "windowStart": "2026-11-21",
-  "windowEnd": "2026-12-04",
+  "windowStart": "2026-11-22",
+  "windowEnd": "2026-12-05",
   "status": "verified",
-  "generatedAt": "2026-12-04T09:40:33.838Z",
+  "generatedAt": "2026-12-05T09:19:36.333Z",
   "sourceName": "Official primary sources",
   "articles": [
     {
@@ -21,7 +21,7 @@
       "sourceUrl": "https://www.benefits.va.gov/HOMELOANS/documents/circulars/26-26-06.pdf",
       "documentReference": "Circular 26-26-6",
       "mortgageRelevance": "Official mortgage-program policy circular.",
-      "verifiedAt": "2026-12-04T09:40:21.802Z",
+      "verifiedAt": "2026-12-05T09:19:05.884Z",
       "contentFingerprint": "929004f23d3d266728a8ca7dee1dbad42ac5be2411206060fc9d3116f24273ae",
       "firstSeenAt": "2026-12-04T09:40:21.802Z"
     }

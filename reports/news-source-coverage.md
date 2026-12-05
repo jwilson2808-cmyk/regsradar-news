@@ -1,5 +1,5 @@
 # News source coverage
-Checked: 2026-12-04T09:40:33.838Z
+Checked: 2026-12-05T09:19:36.333Z
 Active verified articles: 1
 
 Website accessibility is distinct from working document monitoring. State legislative index checks do not constitute bill-action monitoring.
@@ -52,7 +52,7 @@ Website accessibility is distinct from working document monitoring. State legisl
 | Montana Dept of Administration Division of Banking & Financial Institutions | partial_scan | 0 |
 | Nebraska Department of Banking and Finance | partial_scan | 0 |
 | Nevada Department of Business & Industry Financial Institutions Division | partial_scan | 0 |
-| New Hampshire Banking Department | no_parseable_publications | 0 |
+| New Hampshire Banking Department | failed | 0 |
 | New Jersey Department of Banking and Insurance | partial_scan | 0 |
 | New Mexico Regulation and Licensing Department Financial Institutions Division | partial_scan | 0 |
 | New York State Department of Financial Services | partial_scan | 0 |
@@ -109,7 +109,7 @@ Website accessibility is distinct from working document monitoring. State legisl
 | North Carolina Legislature | action_adapter_required | 0 |
 | North Dakota Legislature | action_adapter_required | 0 |
 | Ohio Legislature | failed | 0 |
-| Oklahoma Legislature | action_adapter_required | 0 |
+| Oklahoma Legislature | failed | 0 |
 | Oregon Legislature | action_adapter_required | 0 |
 | Pennsylvania Legislature | failed | 0 |
 | Rhode Island Legislature | action_adapter_required | 0 |
