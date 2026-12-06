@@ -1,5 +1,5 @@
 # News source coverage
-Checked: 2026-12-05T09:19:36.333Z
+Checked: 2026-12-06T09:18:22.188Z
 Active verified articles: 1
 
 Website accessibility is distinct from working document monitoring. State legislative index checks do not constitute bill-action monitoring.
@@ -94,7 +94,7 @@ Website accessibility is distinct from working document monitoring. State legisl
 | Louisiana Legislature | action_adapter_required | 0 |
 | Maine Legislature | action_adapter_required | 0 |
 | Maryland Legislature | action_adapter_required | 0 |
-| Massachusetts Legislature | action_adapter_required | 0 |
+| Massachusetts Legislature | failed | 0 |
 | Michigan Legislature | action_adapter_required | 0 |
 | Minnesota Legislature | action_adapter_required | 0 |
 | Mississippi Legislature | action_adapter_required | 0 |
@@ -109,7 +109,7 @@ Website accessibility is distinct from working document monitoring. State legisl
 | North Carolina Legislature | action_adapter_required | 0 |
 | North Dakota Legislature | action_adapter_required | 0 |
 | Ohio Legislature | failed | 0 |
-| Oklahoma Legislature | failed | 0 |
+| Oklahoma Legislature | action_adapter_required | 0 |
 | Oregon Legislature | action_adapter_required | 0 |
 | Pennsylvania Legislature | failed | 0 |
 | Rhode Island Legislature | action_adapter_required | 0 |
