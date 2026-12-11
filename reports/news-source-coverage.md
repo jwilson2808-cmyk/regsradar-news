@@ -1,6 +1,6 @@
 # News source coverage
-Checked: 2026-12-09T23:34:40.720Z
-Active verified articles: 1
+Checked: 2026-12-11T01:44:14.670Z
+Active verified articles: 2
 
 Website accessibility is distinct from working document monitoring. State legislative index checks do not constitute bill-action monitoring.
 
@@ -15,7 +15,7 @@ Website accessibility is distinct from working document monitoring. State legisl
 | FHFA | no_parseable_publications | 0 |
 | OCC | failed | 0 |
 | Federal Reserve | partial_scan | 0 |
-| FDIC | partial_scan | 0 |
+| FDIC | partial_scan | 1 |
 | NCUA | partial_scan | 0 |
 | Fannie Mae | failed | 0 |
 | Fannie Mae Policy Announcements | failed | 0 |
@@ -43,7 +43,7 @@ Website accessibility is distinct from working document monitoring. State legisl
 | Kentucky Department of Financial Institutions | partial_scan | 0 |
 | Louisiana Office of Financial Institutions | no_parseable_publications | 0 |
 | Maine Bureau of Financial Institutions | failed | 0 |
-| Maryland Department of Labor Office of Financial Regulation | failed | 0 |
+| Maryland Department of Labor Office of Financial Regulation | partial_scan | 0 |
 | Massachusetts Division of Banks | partial_scan | 0 |
 | Michigan Department of Insurance and Financial Services | failed | 0 |
 | Minnesota Department of Commerce | partial_scan | 0 |
@@ -53,26 +53,26 @@ Website accessibility is distinct from working document monitoring. State legisl
 | Nebraska Department of Banking and Finance | partial_scan | 0 |
 | Nevada Department of Business & Industry Financial Institutions Division | partial_scan | 0 |
 | New Hampshire Banking Department | failed | 0 |
-| New Jersey Department of Banking and Insurance | partial_scan | 0 |
+| New Jersey Department of Banking and Insurance | no_parseable_publications | 0 |
 | New Mexico Regulation and Licensing Department Financial Institutions Division | partial_scan | 0 |
 | New York State Department of Financial Services | partial_scan | 0 |
 | North Carolina Office of the Commissioner of Banks | partial_scan | 0 |
-| North Dakota Department of Financial Institutions | partial_scan | 0 |
+| North Dakota Department of Financial Institutions | limited_document_scan | 0 |
 | Ohio Division of Financial Institutions | failed | 0 |
 | Oklahoma Banking Department | failed | 0 |
 | Oregon Division of Financial Regulation | partial_scan | 0 |
 | Pennsylvania Department of Banking & Securities | no_parseable_publications | 0 |
 | Rhode Island Department of Business Regulation | failed | 0 |
 | South Carolina State Board of Financial Institutions Banking Division | no_parseable_publications | 0 |
-| South Dakota Department of Labor and Regulation Division of Banking | failed | 0 |
+| South Dakota Department of Labor and Regulation Division of Banking | partial_scan | 0 |
 | Tennessee Department of Financial Institutions | failed | 0 |
-| Texas Department of Banking | failed | 0 |
+| Texas Department of Banking | partial_scan | 0 |
 | Utah Department of Financial Institutions | partial_scan | 0 |
 | Vermont Department of Financial Regulation | failed | 0 |
 | Virginia State Corporation Commission Bureau of Financial Institutions | partial_scan | 0 |
 | Washington State Department of Financial Institutions | partial_scan | 0 |
 | West Virginia Division of Financial Institutions | failed | 0 |
-| Wisconsin Department of Financial Institutions | no_parseable_publications | 0 |
+| Wisconsin Department of Financial Institutions | failed | 0 |
 | Wyoming Division of Banking | no_parseable_publications | 0 |
 | Alabama Legislature | failed | 0 |
 | Alaska Legislature | failed | 0 |
@@ -83,7 +83,7 @@ Website accessibility is distinct from working document monitoring. State legisl
 | Connecticut Legislature | failed | 0 |
 | Delaware Legislature | action_adapter_required | 0 |
 | Florida Legislature | action_adapter_required | 0 |
-| Georgia Legislature | action_adapter_required | 0 |
+| Georgia Legislature | failed | 0 |
 | Hawaii Legislature | failed | 0 |
 | Idaho Legislature | action_adapter_required | 0 |
 | Illinois Legislature | failed | 0 |
@@ -117,15 +117,15 @@ Website accessibility is distinct from working document monitoring. State legisl
 | South Dakota Legislature | action_adapter_required | 0 |
 | Tennessee Legislature | action_adapter_required | 0 |
 | Texas Legislature | action_adapter_required | 0 |
-| Utah Legislature | action_adapter_required | 0 |
+| Utah Legislature | failed | 0 |
 | Vermont Legislature | action_adapter_required | 0 |
 | Virginia Legislature | action_adapter_required | 0 |
 | Washington Legislature | failed | 0 |
-| West Virginia Legislature | action_adapter_required | 0 |
-| Wisconsin Legislature | action_adapter_required | 0 |
+| West Virginia Legislature | failed | 0 |
+| Wisconsin Legislature | failed | 0 |
 | Wyoming Legislature | action_adapter_required | 0 |
 | Congress.gov public legislation | public_source_unavailable | 0 |
-| U.S. Congress / GovInfo bill status | partial_scan | 0 |
+| U.S. Congress / GovInfo bill status | limited_structured_scan | 0 |
 | State attorneys general across 50 states | not_configured | 0 |
 | State housing finance agencies across 50 states | not_configured | 0 |
 
