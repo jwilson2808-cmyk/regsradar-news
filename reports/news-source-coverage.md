@@ -1,5 +1,5 @@
 # News source coverage
-Checked: 2026-12-11T01:44:14.670Z
+Checked: 2026-12-12T01:42:59.654Z
 Active verified articles: 2
 
 Website accessibility is distinct from working document monitoring. State legislative index checks do not constitute bill-action monitoring.
@@ -57,7 +57,7 @@ Website accessibility is distinct from working document monitoring. State legisl
 | New Mexico Regulation and Licensing Department Financial Institutions Division | partial_scan | 0 |
 | New York State Department of Financial Services | partial_scan | 0 |
 | North Carolina Office of the Commissioner of Banks | partial_scan | 0 |
-| North Dakota Department of Financial Institutions | limited_document_scan | 0 |
+| North Dakota Department of Financial Institutions | no_parseable_publications | 0 |
 | Ohio Division of Financial Institutions | failed | 0 |
 | Oklahoma Banking Department | failed | 0 |
 | Oregon Division of Financial Regulation | partial_scan | 0 |
@@ -83,7 +83,7 @@ Website accessibility is distinct from working document monitoring. State legisl
 | Connecticut Legislature | failed | 0 |
 | Delaware Legislature | action_adapter_required | 0 |
 | Florida Legislature | action_adapter_required | 0 |
-| Georgia Legislature | failed | 0 |
+| Georgia Legislature | action_adapter_required | 0 |
 | Hawaii Legislature | failed | 0 |
 | Idaho Legislature | action_adapter_required | 0 |
 | Illinois Legislature | failed | 0 |
@@ -107,7 +107,7 @@ Website accessibility is distinct from working document monitoring. State legisl
 | New Mexico Legislature | action_adapter_required | 0 |
 | New York Legislature | action_adapter_required | 0 |
 | North Carolina Legislature | action_adapter_required | 0 |
-| North Dakota Legislature | action_adapter_required | 0 |
+| North Dakota Legislature | failed | 0 |
 | Ohio Legislature | failed | 0 |
 | Oklahoma Legislature | action_adapter_required | 0 |
 | Oregon Legislature | action_adapter_required | 0 |
@@ -117,11 +117,11 @@ Website accessibility is distinct from working document monitoring. State legisl
 | South Dakota Legislature | action_adapter_required | 0 |
 | Tennessee Legislature | action_adapter_required | 0 |
 | Texas Legislature | action_adapter_required | 0 |
-| Utah Legislature | failed | 0 |
-| Vermont Legislature | action_adapter_required | 0 |
+| Utah Legislature | action_adapter_required | 0 |
+| Vermont Legislature | failed | 0 |
 | Virginia Legislature | action_adapter_required | 0 |
 | Washington Legislature | failed | 0 |
-| West Virginia Legislature | failed | 0 |
+| West Virginia Legislature | action_adapter_required | 0 |
 | Wisconsin Legislature | failed | 0 |
 | Wyoming Legislature | action_adapter_required | 0 |
 | Congress.gov public legislation | public_source_unavailable | 0 |

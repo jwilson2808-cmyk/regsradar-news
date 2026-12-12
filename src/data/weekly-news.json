@@ -1,8 +1,8 @@
 {
-  "windowStart": "2026-11-27",
-  "windowEnd": "2026-12-10",
+  "windowStart": "2026-11-28",
+  "windowEnd": "2026-12-11",
   "status": "verified",
-  "generatedAt": "2026-12-11T01:44:14.670Z",
+  "generatedAt": "2026-12-12T01:42:59.654Z",
   "sourceName": "Official primary sources",
   "articles": [
     {
@@ -22,7 +22,7 @@
       "sourceUrl": "https://www.fdic.gov/news/press-releases/2026/agencies-issue-final-rules-modernize-regulatory-capital-framework-and",
       "documentReference": null,
       "contentFingerprint": "dace340d4a9ecd3f33f1f20f291b72273ea9fc5467e62b4c3dcf1eb4f85d3df1",
-      "verifiedAt": "2026-12-11T01:43:43.671Z",
+      "verifiedAt": "2026-12-12T01:42:27.618Z",
       "firstSeenAt": "2026-12-11T01:43:43.671Z"
     },
     {
@@ -41,7 +41,7 @@
       "sourceUrl": "https://www.benefits.va.gov/HOMELOANS/documents/circulars/26-26-06.pdf",
       "documentReference": "Circular 26-26-6",
       "mortgageRelevance": "Official mortgage-program policy circular.",
-      "verifiedAt": "2026-12-11T01:43:43.620Z",
+      "verifiedAt": "2026-12-12T01:42:28.058Z",
       "contentFingerprint": "929004f23d3d266728a8ca7dee1dbad42ac5be2411206060fc9d3116f24273ae",
       "firstSeenAt": "2026-12-04T09:40:21.802Z"
     }
