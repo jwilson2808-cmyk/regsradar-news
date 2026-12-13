@@ -1,5 +1,5 @@
 # News source coverage
-Checked: 2026-12-12T01:42:59.654Z
+Checked: 2026-12-13T00:20:10.442Z
 Active verified articles: 2
 
 Website accessibility is distinct from working document monitoring. State legislative index checks do not constitute bill-action monitoring.
@@ -72,7 +72,7 @@ Website accessibility is distinct from working document monitoring. State legisl
 | Virginia State Corporation Commission Bureau of Financial Institutions | partial_scan | 0 |
 | Washington State Department of Financial Institutions | partial_scan | 0 |
 | West Virginia Division of Financial Institutions | failed | 0 |
-| Wisconsin Department of Financial Institutions | failed | 0 |
+| Wisconsin Department of Financial Institutions | no_parseable_publications | 0 |
 | Wyoming Division of Banking | no_parseable_publications | 0 |
 | Alabama Legislature | failed | 0 |
 | Alaska Legislature | failed | 0 |
@@ -107,9 +107,9 @@ Website accessibility is distinct from working document monitoring. State legisl
 | New Mexico Legislature | action_adapter_required | 0 |
 | New York Legislature | action_adapter_required | 0 |
 | North Carolina Legislature | action_adapter_required | 0 |
-| North Dakota Legislature | failed | 0 |
+| North Dakota Legislature | action_adapter_required | 0 |
 | Ohio Legislature | failed | 0 |
-| Oklahoma Legislature | action_adapter_required | 0 |
+| Oklahoma Legislature | failed | 0 |
 | Oregon Legislature | action_adapter_required | 0 |
 | Pennsylvania Legislature | failed | 0 |
 | Rhode Island Legislature | action_adapter_required | 0 |
@@ -118,11 +118,11 @@ Website accessibility is distinct from working document monitoring. State legisl
 | Tennessee Legislature | action_adapter_required | 0 |
 | Texas Legislature | action_adapter_required | 0 |
 | Utah Legislature | action_adapter_required | 0 |
-| Vermont Legislature | failed | 0 |
+| Vermont Legislature | action_adapter_required | 0 |
 | Virginia Legislature | action_adapter_required | 0 |
 | Washington Legislature | failed | 0 |
 | West Virginia Legislature | action_adapter_required | 0 |
-| Wisconsin Legislature | failed | 0 |
+| Wisconsin Legislature | action_adapter_required | 0 |
 | Wyoming Legislature | action_adapter_required | 0 |
 | Congress.gov public legislation | public_source_unavailable | 0 |
 | U.S. Congress / GovInfo bill status | limited_structured_scan | 0 |
