@@ -1,33 +1,10 @@
 {
-  "windowStart": "2026-12-04",
-  "windowEnd": "2026-12-17",
+  "windowStart": "2026-12-05",
+  "windowEnd": "2026-12-18",
   "status": "verified",
-  "generatedAt": "2026-12-17T15:15:11.038Z",
+  "generatedAt": "2026-12-18T15:10:41.238Z",
   "sourceName": "Official primary sources",
   "articles": [
-    {
-      "id": "bill-119-HR-11389",
-      "agency": "U.S. Congress",
-      "sourceName": "U.S. Congress / GovInfo",
-      "category": "Federal",
-      "title": "H.R. 11389 — To amend section 232 and section 242 of the National Housing Act to prohibit the Secretary of Housing and Urban Development from insuring mortgages for hospitals if the mortgagor is foreign owned, and for other purposes.",
-      "summary": "To amend section 232 and section 242 of the National Housing Act to prohibit the Secretary of Housing and Urban Development from insuring mortgages for hospitals if the mortgagor is foreign owned, and for other purposes.",
-      "whatChanged": "Introduced in House",
-      "whyItMatters": "A mortgage-related legislative proposal, not an existing legal obligation. Its requirements may change during the legislative process.",
-      "affectedArea": "Underwriting and program requirements",
-      "topic": "Underwriting and program requirements",
-      "updateType": "Proposed Legislation",
-      "publishedDate": "2026-12-11",
-      "materialUpdatedDate": "2026-12-11",
-      "materialUpdateVerified": true,
-      "legislativeAction": "Introduced in House",
-      "documentReference": "119-HR-11389",
-      "sourceUrl": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr11389.xml",
-      "mortgageRelevance": "Mortgage-related substantive federal legislative action.",
-      "verifiedAt": "2026-12-17T15:15:11.037Z",
-      "contentFingerprint": "c830f0faac07272f64c86da134cf66a7fcf1f32451656023d0eae9c420f3ea90",
-      "firstSeenAt": "2026-12-16T19:01:27.746Z"
-    },
     {
       "id": "fdic-af9772545104f6e7",
       "agency": "FDIC",
@@ -45,7 +22,7 @@
       "sourceUrl": "https://www.fdic.gov/news/press-releases/2026/agencies-issue-final-rules-modernize-regulatory-capital-framework-and",
       "documentReference": null,
       "contentFingerprint": "dace340d4a9ecd3f33f1f20f291b72273ea9fc5467e62b4c3dcf1eb4f85d3df1",
-      "verifiedAt": "2026-12-17T15:14:53.579Z",
+      "verifiedAt": "2026-12-18T15:10:12.302Z",
       "firstSeenAt": "2026-12-11T01:43:43.671Z"
     }
   ]

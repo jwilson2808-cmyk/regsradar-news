@@ -1,6 +1,6 @@
 # News source coverage
-Checked: 2026-12-17T15:15:11.038Z
-Active verified articles: 2
+Checked: 2026-12-18T15:10:41.238Z
+Active verified articles: 1
 
 Website accessibility is distinct from working document monitoring. State legislative index checks do not constitute bill-action monitoring.
 
@@ -125,7 +125,7 @@ Website accessibility is distinct from working document monitoring. State legisl
 | Wisconsin Legislature | action_adapter_required | 0 |
 | Wyoming Legislature | action_adapter_required | 0 |
 | Congress.gov public legislation | public_source_unavailable | 0 |
-| U.S. Congress / GovInfo bill status | limited_structured_scan | 1 |
+| U.S. Congress / GovInfo bill status | limited_structured_scan | 0 |
 | State attorneys general across 50 states | not_configured | 0 |
 | State housing finance agencies across 50 states | not_configured | 0 |
 
