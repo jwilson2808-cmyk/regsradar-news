@@ -1,5 +1,5 @@
 # News source coverage
-Checked: 2026-12-19T14:25:47.617Z
+Checked: 2026-12-20T14:43:17.841Z
 Active verified articles: 1
 
 Website accessibility is distinct from working document monitoring. State legislative index checks do not constitute bill-action monitoring.
@@ -21,7 +21,7 @@ Website accessibility is distinct from working document monitoring. State legisl
 | Fannie Mae Policy Announcements | failed | 0 |
 | Freddie Mac Single-Family | partial_scan | 0 |
 | Freddie Mac Guide Bulletins | no_parseable_publications | 0 |
-| VA Home Loan Circulars | no_parseable_publications | 0 |
+| VA Home Loan Circulars | limited_document_scan | 0 |
 | USDA Rural Development | failed | 0 |
 | Ginnie Mae Issuer Requirements | no_parseable_publications | 0 |
 | Alabama State Banking Department | no_parseable_publications | 0 |
@@ -116,7 +116,7 @@ Website accessibility is distinct from working document monitoring. State legisl
 | South Carolina Legislature | action_adapter_required | 0 |
 | South Dakota Legislature | action_adapter_required | 0 |
 | Tennessee Legislature | action_adapter_required | 0 |
-| Texas Legislature | failed | 0 |
+| Texas Legislature | action_adapter_required | 0 |
 | Utah Legislature | action_adapter_required | 0 |
 | Vermont Legislature | action_adapter_required | 0 |
 | Virginia Legislature | action_adapter_required | 0 |
