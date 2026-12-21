@@ -1,5 +1,5 @@
 # News source coverage
-Checked: 2026-12-20T14:43:17.841Z
+Checked: 2026-12-21T18:00:46.983Z
 Active verified articles: 1
 
 Website accessibility is distinct from working document monitoring. State legislative index checks do not constitute bill-action monitoring.
@@ -8,7 +8,7 @@ Website accessibility is distinct from working document monitoring. State legisl
 | --- | --- | --- |
 | Fannie Mae | verification_failed | 0 |
 | Fannie Mae | verification_failed | 0 |
-| Federal Register reviewed mortgage publications | reviewed_subset | 12 |
+| Federal Register reviewed mortgage publications | reviewed_subset | 11 |
 | CFPB | partial_scan | 0 |
 | HUD | partial_scan | 0 |
 | HUD/FHA Mortgagee Letters | partial_scan | 0 |
@@ -31,7 +31,7 @@ Website accessibility is distinct from working document monitoring. State legisl
 | California Department of Financial Protection and Innovation | partial_scan | 0 |
 | Colorado Department of Regulatory Agencies Division of Banking | failed | 0 |
 | State of Connecticut Department of Banking | partial_scan | 0 |
-| Delaware Office of the State Bank Commissioner | failed | 0 |
+| Delaware Office of the State Bank Commissioner | partial_scan | 0 |
 | Florida Office of Financial Regulation | partial_scan | 0 |
 | Georgia Department of Banking & Finance | partial_scan | 0 |
 | Hawaii Department of Commerce and Consumer Affairs - Financial Institutions | partial_scan | 0 |
@@ -49,7 +49,7 @@ Website accessibility is distinct from working document monitoring. State legisl
 | Minnesota Department of Commerce | partial_scan | 0 |
 | Mississippi Department of Banking and Consumer Finance | partial_scan | 0 |
 | Missouri Division of Finance | no_parseable_publications | 0 |
-| Montana Dept of Administration Division of Banking & Financial Institutions | failed | 0 |
+| Montana Dept of Administration Division of Banking & Financial Institutions | partial_scan | 0 |
 | Nebraska Department of Banking and Finance | partial_scan | 0 |
 | Nevada Department of Business & Industry Financial Institutions Division | partial_scan | 0 |
 | New Hampshire Banking Department | failed | 0 |
@@ -85,7 +85,7 @@ Website accessibility is distinct from working document monitoring. State legisl
 | Florida Legislature | action_adapter_required | 0 |
 | Georgia Legislature | action_adapter_required | 0 |
 | Hawaii Legislature | failed | 0 |
-| Idaho Legislature | action_adapter_required | 0 |
+| Idaho Legislature | failed | 0 |
 | Illinois Legislature | failed | 0 |
 | Indiana Legislature | action_adapter_required | 0 |
 | Iowa Legislature | action_adapter_required | 0 |
@@ -94,13 +94,13 @@ Website accessibility is distinct from working document monitoring. State legisl
 | Louisiana Legislature | action_adapter_required | 0 |
 | Maine Legislature | action_adapter_required | 0 |
 | Maryland Legislature | action_adapter_required | 0 |
-| Massachusetts Legislature | failed | 0 |
+| Massachusetts Legislature | action_adapter_required | 0 |
 | Michigan Legislature | action_adapter_required | 0 |
 | Minnesota Legislature | action_adapter_required | 0 |
 | Mississippi Legislature | action_adapter_required | 0 |
 | Missouri Legislature | failed | 0 |
 | Montana Legislature | failed | 0 |
-| Nebraska Legislature | failed | 0 |
+| Nebraska Legislature | action_adapter_required | 0 |
 | Nevada Legislature | action_adapter_required | 0 |
 | New Hampshire Legislature | action_adapter_required | 0 |
 | New Jersey Legislature | action_adapter_required | 0 |
@@ -109,10 +109,10 @@ Website accessibility is distinct from working document monitoring. State legisl
 | North Carolina Legislature | action_adapter_required | 0 |
 | North Dakota Legislature | action_adapter_required | 0 |
 | Ohio Legislature | failed | 0 |
-| Oklahoma Legislature | failed | 0 |
+| Oklahoma Legislature | action_adapter_required | 0 |
 | Oregon Legislature | action_adapter_required | 0 |
 | Pennsylvania Legislature | failed | 0 |
-| Rhode Island Legislature | failed | 0 |
+| Rhode Island Legislature | action_adapter_required | 0 |
 | South Carolina Legislature | action_adapter_required | 0 |
 | South Dakota Legislature | action_adapter_required | 0 |
 | Tennessee Legislature | action_adapter_required | 0 |
