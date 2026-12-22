@@ -1,8 +1,8 @@
 {
-  "windowStart": "2026-12-08",
-  "windowEnd": "2026-12-21",
+  "windowStart": "2026-12-09",
+  "windowEnd": "2026-12-22",
   "status": "verified",
-  "generatedAt": "2026-12-21T18:00:46.983Z",
+  "generatedAt": "2026-12-22T15:59:53.739Z",
   "sourceName": "Official primary sources",
   "articles": [
     {
@@ -22,7 +22,7 @@
       "sourceUrl": "https://www.fdic.gov/news/press-releases/2026/agencies-issue-final-rules-modernize-regulatory-capital-framework-and",
       "documentReference": null,
       "contentFingerprint": "dace340d4a9ecd3f33f1f20f291b72273ea9fc5467e62b4c3dcf1eb4f85d3df1",
-      "verifiedAt": "2026-12-21T18:00:20.925Z",
+      "verifiedAt": "2026-12-22T15:59:37.389Z",
       "firstSeenAt": "2026-12-11T01:43:43.671Z"
     }
   ]

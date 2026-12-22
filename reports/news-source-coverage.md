@@ -1,5 +1,5 @@
 # News source coverage
-Checked: 2026-12-21T18:00:46.983Z
+Checked: 2026-12-22T15:59:53.739Z
 Active verified articles: 1
 
 Website accessibility is distinct from working document monitoring. State legislative index checks do not constitute bill-action monitoring.
@@ -85,7 +85,7 @@ Website accessibility is distinct from working document monitoring. State legisl
 | Florida Legislature | action_adapter_required | 0 |
 | Georgia Legislature | action_adapter_required | 0 |
 | Hawaii Legislature | failed | 0 |
-| Idaho Legislature | failed | 0 |
+| Idaho Legislature | action_adapter_required | 0 |
 | Illinois Legislature | failed | 0 |
 | Indiana Legislature | action_adapter_required | 0 |
 | Iowa Legislature | action_adapter_required | 0 |
