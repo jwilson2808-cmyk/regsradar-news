@@ -1,5 +1,5 @@
 # News source coverage
-Checked: 2026-12-22T15:59:53.739Z
+Checked: 2026-12-23T15:54:28.229Z
 Active verified articles: 1
 
 Website accessibility is distinct from working document monitoring. State legislative index checks do not constitute bill-action monitoring.
@@ -80,7 +80,7 @@ Website accessibility is distinct from working document monitoring. State legisl
 | Arkansas Legislature | action_adapter_required | 0 |
 | California Legislature | failed | 0 |
 | Colorado Legislature | action_adapter_required | 0 |
-| Connecticut Legislature | failed | 0 |
+| Connecticut Legislature | action_adapter_required | 0 |
 | Delaware Legislature | action_adapter_required | 0 |
 | Florida Legislature | action_adapter_required | 0 |
 | Georgia Legislature | action_adapter_required | 0 |
@@ -121,7 +121,7 @@ Website accessibility is distinct from working document monitoring. State legisl
 | Vermont Legislature | action_adapter_required | 0 |
 | Virginia Legislature | action_adapter_required | 0 |
 | Washington Legislature | failed | 0 |
-| West Virginia Legislature | action_adapter_required | 0 |
+| West Virginia Legislature | failed | 0 |
 | Wisconsin Legislature | action_adapter_required | 0 |
 | Wyoming Legislature | action_adapter_required | 0 |
 | Congress.gov public legislation | public_source_unavailable | 0 |
