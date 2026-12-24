@@ -1,6 +1,6 @@
 # News source coverage
-Checked: 2026-12-23T15:54:28.229Z
-Active verified articles: 1
+Checked: 2026-12-24T15:48:11.386Z
+Active verified articles: 0
 
 Website accessibility is distinct from working document monitoring. State legislative index checks do not constitute bill-action monitoring.
 
@@ -8,14 +8,14 @@ Website accessibility is distinct from working document monitoring. State legisl
 | --- | --- | --- |
 | Fannie Mae | verification_failed | 0 |
 | Fannie Mae | verification_failed | 0 |
-| Federal Register reviewed mortgage publications | reviewed_subset | 11 |
+| Federal Register reviewed mortgage publications | reviewed_subset | 10 |
 | CFPB | partial_scan | 0 |
 | HUD | partial_scan | 0 |
 | HUD/FHA Mortgagee Letters | partial_scan | 0 |
 | FHFA | no_parseable_publications | 0 |
 | OCC | failed | 0 |
 | Federal Reserve | partial_scan | 0 |
-| FDIC | partial_scan | 1 |
+| FDIC | partial_scan | 0 |
 | NCUA | partial_scan | 0 |
 | Fannie Mae | failed | 0 |
 | Fannie Mae Policy Announcements | failed | 0 |
@@ -98,7 +98,7 @@ Website accessibility is distinct from working document monitoring. State legisl
 | Michigan Legislature | action_adapter_required | 0 |
 | Minnesota Legislature | action_adapter_required | 0 |
 | Mississippi Legislature | action_adapter_required | 0 |
-| Missouri Legislature | failed | 0 |
+| Missouri Legislature | action_adapter_required | 0 |
 | Montana Legislature | failed | 0 |
 | Nebraska Legislature | action_adapter_required | 0 |
 | Nevada Legislature | action_adapter_required | 0 |
@@ -121,7 +121,7 @@ Website accessibility is distinct from working document monitoring. State legisl
 | Vermont Legislature | action_adapter_required | 0 |
 | Virginia Legislature | action_adapter_required | 0 |
 | Washington Legislature | failed | 0 |
-| West Virginia Legislature | failed | 0 |
+| West Virginia Legislature | action_adapter_required | 0 |
 | Wisconsin Legislature | action_adapter_required | 0 |
 | Wyoming Legislature | action_adapter_required | 0 |
 | Congress.gov public legislation | public_source_unavailable | 0 |
