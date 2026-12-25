@@ -1,5 +1,5 @@
 # News source coverage
-Checked: 2026-12-24T15:48:11.386Z
+Checked: 2026-12-25T15:52:19.492Z
 Active verified articles: 0
 
 Website accessibility is distinct from working document monitoring. State legislative index checks do not constitute bill-action monitoring.
@@ -77,11 +77,11 @@ Website accessibility is distinct from working document monitoring. State legisl
 | Alabama Legislature | failed | 0 |
 | Alaska Legislature | failed | 0 |
 | Arizona Legislature | action_adapter_required | 0 |
-| Arkansas Legislature | action_adapter_required | 0 |
+| Arkansas Legislature | failed | 0 |
 | California Legislature | failed | 0 |
 | Colorado Legislature | action_adapter_required | 0 |
 | Connecticut Legislature | action_adapter_required | 0 |
-| Delaware Legislature | action_adapter_required | 0 |
+| Delaware Legislature | failed | 0 |
 | Florida Legislature | action_adapter_required | 0 |
 | Georgia Legislature | action_adapter_required | 0 |
 | Hawaii Legislature | failed | 0 |
@@ -98,7 +98,7 @@ Website accessibility is distinct from working document monitoring. State legisl
 | Michigan Legislature | action_adapter_required | 0 |
 | Minnesota Legislature | action_adapter_required | 0 |
 | Mississippi Legislature | action_adapter_required | 0 |
-| Missouri Legislature | action_adapter_required | 0 |
+| Missouri Legislature | failed | 0 |
 | Montana Legislature | failed | 0 |
 | Nebraska Legislature | action_adapter_required | 0 |
 | Nevada Legislature | action_adapter_required | 0 |
@@ -122,7 +122,7 @@ Website accessibility is distinct from working document monitoring. State legisl
 | Virginia Legislature | action_adapter_required | 0 |
 | Washington Legislature | failed | 0 |
 | West Virginia Legislature | action_adapter_required | 0 |
-| Wisconsin Legislature | action_adapter_required | 0 |
+| Wisconsin Legislature | failed | 0 |
 | Wyoming Legislature | action_adapter_required | 0 |
 | Congress.gov public legislation | public_source_unavailable | 0 |
 | U.S. Congress / GovInfo bill status | limited_structured_scan | 0 |
