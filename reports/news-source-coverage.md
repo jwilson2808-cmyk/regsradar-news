@@ -1,5 +1,5 @@
 # News source coverage
-Checked: 2026-12-25T15:52:19.492Z
+Checked: 2026-12-26T15:01:28.818Z
 Active verified articles: 0
 
 Website accessibility is distinct from working document monitoring. State legislative index checks do not constitute bill-action monitoring.
@@ -21,7 +21,7 @@ Website accessibility is distinct from working document monitoring. State legisl
 | Fannie Mae Policy Announcements | failed | 0 |
 | Freddie Mac Single-Family | partial_scan | 0 |
 | Freddie Mac Guide Bulletins | no_parseable_publications | 0 |
-| VA Home Loan Circulars | limited_document_scan | 0 |
+| VA Home Loan Circulars | partial_scan | 0 |
 | USDA Rural Development | failed | 0 |
 | Ginnie Mae Issuer Requirements | no_parseable_publications | 0 |
 | Alabama State Banking Department | no_parseable_publications | 0 |
@@ -72,7 +72,7 @@ Website accessibility is distinct from working document monitoring. State legisl
 | Virginia State Corporation Commission Bureau of Financial Institutions | partial_scan | 0 |
 | Washington State Department of Financial Institutions | partial_scan | 0 |
 | West Virginia Division of Financial Institutions | failed | 0 |
-| Wisconsin Department of Financial Institutions | no_parseable_publications | 0 |
+| Wisconsin Department of Financial Institutions | failed | 0 |
 | Wyoming Division of Banking | no_parseable_publications | 0 |
 | Alabama Legislature | failed | 0 |
 | Alaska Legislature | failed | 0 |
@@ -81,7 +81,7 @@ Website accessibility is distinct from working document monitoring. State legisl
 | California Legislature | failed | 0 |
 | Colorado Legislature | action_adapter_required | 0 |
 | Connecticut Legislature | action_adapter_required | 0 |
-| Delaware Legislature | failed | 0 |
+| Delaware Legislature | action_adapter_required | 0 |
 | Florida Legislature | action_adapter_required | 0 |
 | Georgia Legislature | action_adapter_required | 0 |
 | Hawaii Legislature | failed | 0 |
