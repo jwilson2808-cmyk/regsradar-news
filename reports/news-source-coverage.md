@@ -1,5 +1,5 @@
 # News source coverage
-Checked: 2026-12-26T15:01:28.818Z
+Checked: 2026-12-27T15:29:49.627Z
 Active verified articles: 0
 
 Website accessibility is distinct from working document monitoring. State legislative index checks do not constitute bill-action monitoring.
@@ -8,7 +8,7 @@ Website accessibility is distinct from working document monitoring. State legisl
 | --- | --- | --- |
 | Fannie Mae | verification_failed | 0 |
 | Fannie Mae | verification_failed | 0 |
-| Federal Register reviewed mortgage publications | reviewed_subset | 10 |
+| Federal Register reviewed mortgage publications | reviewed_subset | 9 |
 | CFPB | partial_scan | 0 |
 | HUD | partial_scan | 0 |
 | HUD/FHA Mortgagee Letters | partial_scan | 0 |
@@ -21,7 +21,7 @@ Website accessibility is distinct from working document monitoring. State legisl
 | Fannie Mae Policy Announcements | failed | 0 |
 | Freddie Mac Single-Family | partial_scan | 0 |
 | Freddie Mac Guide Bulletins | no_parseable_publications | 0 |
-| VA Home Loan Circulars | partial_scan | 0 |
+| VA Home Loan Circulars | limited_document_scan | 0 |
 | USDA Rural Development | failed | 0 |
 | Ginnie Mae Issuer Requirements | no_parseable_publications | 0 |
 | Alabama State Banking Department | no_parseable_publications | 0 |
@@ -52,7 +52,7 @@ Website accessibility is distinct from working document monitoring. State legisl
 | Montana Dept of Administration Division of Banking & Financial Institutions | partial_scan | 0 |
 | Nebraska Department of Banking and Finance | partial_scan | 0 |
 | Nevada Department of Business & Industry Financial Institutions Division | partial_scan | 0 |
-| New Hampshire Banking Department | failed | 0 |
+| New Hampshire Banking Department | no_parseable_publications | 0 |
 | New Jersey Department of Banking and Insurance | no_parseable_publications | 0 |
 | New Mexico Regulation and Licensing Department Financial Institutions Division | partial_scan | 0 |
 | New York State Department of Financial Services | partial_scan | 0 |
@@ -72,12 +72,12 @@ Website accessibility is distinct from working document monitoring. State legisl
 | Virginia State Corporation Commission Bureau of Financial Institutions | partial_scan | 0 |
 | Washington State Department of Financial Institutions | partial_scan | 0 |
 | West Virginia Division of Financial Institutions | failed | 0 |
-| Wisconsin Department of Financial Institutions | failed | 0 |
+| Wisconsin Department of Financial Institutions | no_parseable_publications | 0 |
 | Wyoming Division of Banking | no_parseable_publications | 0 |
 | Alabama Legislature | failed | 0 |
 | Alaska Legislature | failed | 0 |
 | Arizona Legislature | action_adapter_required | 0 |
-| Arkansas Legislature | failed | 0 |
+| Arkansas Legislature | action_adapter_required | 0 |
 | California Legislature | failed | 0 |
 | Colorado Legislature | action_adapter_required | 0 |
 | Connecticut Legislature | action_adapter_required | 0 |
@@ -122,7 +122,7 @@ Website accessibility is distinct from working document monitoring. State legisl
 | Virginia Legislature | action_adapter_required | 0 |
 | Washington Legislature | failed | 0 |
 | West Virginia Legislature | action_adapter_required | 0 |
-| Wisconsin Legislature | failed | 0 |
+| Wisconsin Legislature | action_adapter_required | 0 |
 | Wyoming Legislature | action_adapter_required | 0 |
 | Congress.gov public legislation | public_source_unavailable | 0 |
 | U.S. Congress / GovInfo bill status | limited_structured_scan | 0 |
